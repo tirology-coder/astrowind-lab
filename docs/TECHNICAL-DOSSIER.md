@@ -28,7 +28,7 @@ For a small content-led site, content management is straightforward once the fil
 | Demo URL | `https://astrowind-lab.tirology.workers.dev` |
 | CMS / database | None |
 
-The repository license is MIT. Keep the copyright and license notice when distributing. MIT permits commercial use, modification, distribution and sublicensing subject to its notice/permission conditions; it is supplied without warranty. This applies to licensed repository code, not automatically to third-party assets, fonts, images or external services.
+The repository license is MIT. Keep the copyright and license notice when distributing. MIT permits commercial use, modification, distribution and sublicensing subject to its notice/permission conditions; it is supplied without warranty. This applies to licensed repository code, not automatically to third-party assets, fonts, images or external services.\n\n### Official template price\n\n- AstroWind v1: **$0**; the upstream maintainer distributes it as a free MIT open-source template. No official paid AstroWind v1 theme, CMS subscription or premium template bundle from the maintainer was found in the checked upstream repository/product references.\n- AstroWind v2: price and license terms were not verified in public source material at the research date. Do not assume it will have the same license as v1 until the actual v2 repository and LICENSE are published.
 
 ## Upstream status and roadmap
 
