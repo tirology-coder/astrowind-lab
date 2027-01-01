@@ -178,6 +178,11 @@ Expected flow:
 
 Cloudflare account, domain, DNS, Workers paid usage, D1/R2 and other services may have separate terms/pricing. Current AstroWind static deployment does not require D1 or R2. Never create paid resources or change billing without approval.
 
+### Indicative Cloudflare hosting cost
+
+The static Worker can start on Cloudflare Workers Free: $0/month, with a published allowance of 100,000 requests/day across Worker scripts. Workers Paid starts at $5/month/account with larger included allowances and metered overage. This AstroWind static build does not need D1, R2 or an email provider. Domain registration, any paid plan and usage beyond allowances are separate. Verify current pricing and account limits before deployment.
+
+
 ## Agent safety and verification
 
 - Work on `work/astrowind-demo`; do not push demo edits to `main`.
