@@ -43,8 +43,6 @@ export const headerData = {
           href: getPermalink('/about'),
         },
         {
-        },
-        {
           text: 'Terms',
           href: getPermalink('/terms'),
         },
