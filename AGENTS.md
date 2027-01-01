@@ -121,3 +121,13 @@ After changes, always verify:
 2. `npm run check` passes (astro check + ESLint + Prettier)
 3. Visual check in browser: homepage, blog, dark mode, mobile menu
 4. Structured data describes the site it is on: the `WebSite` / `Organization` block in `src/pages/index.astro` is built only from `config.yaml`; anything you add there must be true for your site
+
+
+## Project research and operating documentation
+
+Before CMS, licensing, pricing, upgrade or deployment decisions, read:
+- `docs/TECHNICAL-DOSSIER.md` — verified architecture, upstream status, CMS options, costs and licenses.
+- `docs/AGENT-RUNBOOK.md` — task-specific editing and safety procedures.
+- `docs/README.md` — documentation index.
+
+The dossier is dated 2027-01-01. Verify linked primary sources before any purchase or production change.
