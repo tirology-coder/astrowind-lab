@@ -49,10 +49,12 @@ export default defineConfig({
   ],
 
   integrations: [
-    sitemap({ filter: (page) => {
-      const pathname = new URL(page).pathname;
-      return pathname !== '/contact' && !pathname.startsWith('/tag/');
-    } }),
+    sitemap({
+      filter: (page) => {
+        const pathname = new URL(page).pathname;
+        return pathname !== '/contact' && !pathname.startsWith('/tag/');
+      },
+    }),
     mdx(),
     icon({
       // Local SVG icons (used as <Icon name="file-name" />) live next to the other assets.
