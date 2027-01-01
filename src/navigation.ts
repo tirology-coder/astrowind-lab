@@ -43,8 +43,6 @@ export const headerData = {
           href: getPermalink('/about'),
         },
         {
-          text: 'Contact',
-          href: getPermalink('/contact'),
         },
         {
           text: 'Terms',
@@ -148,7 +146,6 @@ export const footerData = {
       title: 'Company',
       links: [
         { text: 'About', href: getPermalink('/about') },
-        { text: 'Contact', href: getPermalink('/contact') },
         { text: 'Report an issue', href: 'https://github.com/arthelokyo/astrowind/issues' },
         { text: 'License', href: 'https://github.com/arthelokyo/astrowind/blob/main/LICENSE.md' },
       ],
