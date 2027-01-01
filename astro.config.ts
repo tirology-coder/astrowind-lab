@@ -24,6 +24,8 @@ const whenExternalScripts = (items: (() => AstroIntegration) | (() => AstroInteg
   hasExternalScripts ? (Array.isArray(items) ? items.map((item) => item()) : [items()]) : [];
 
 export default defineConfig({
+  site: process.env.SITE_URL || 'https://tirology-coder.github.io',
+  base: process.env.BASE_PATH || '/',
   output: 'static',
 
   // Prefetch links as they enter the viewport for snappier navigations
