@@ -10,6 +10,11 @@ jobs:
   import:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout destination repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - name: Checkout pinned official source
         uses: actions/checkout@v4
         with:
@@ -18,19 +23,14 @@ jobs:
           path: upstream
           persist-credentials: false
 
-      - name: Replace source Git metadata and prepare destination
-        working-directory: upstream
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
+      - name: Import source into existing main history
         shell: bash
         run: |
           set -euo pipefail
-          rm -rf .git
-          git init -b main
+          rsync -a --delete --exclude='.git' --exclude='.github/workflows/import-template.yml' upstream/ ./
+          git status --short
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "Import official AstroWind starter"
-          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git push -u origin main
+          git push origin HEAD:main
