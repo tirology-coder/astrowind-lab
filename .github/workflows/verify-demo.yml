@@ -31,8 +31,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --no-frozen-lockfile
 
-      - name: Static checks
-        run: pnpm check
+      - name: Astro diagnostics
+        run: pnpm check:astro
+
+      - name: ESLint
+        run: pnpm check:eslint
 
       - name: Build AstroWind
         run: pnpm build
