@@ -144,7 +144,7 @@ Authentication is separate:
 
 ### Decap Turbo (managed service)
 
-Decap Turbo is an optional paid service layered over Decap CMS. Official pricing checked 2027-01-01:
+Decap Turbo is an optional managed layer on top of Decap CMS, not a replacement CMS. As of the official October 2026 general-availability announcement, Turbo backends are part of Decap CMS 3.17.0+. Turbo supplies hosted sign-in, access control, GitHub/GitLab request proxying, a content cache and activity log; content still remains in Git and each save is a commit on the selected branch. The Free plan is a real permanent plan, not a trial. Self-hosted Decap remains free but requires the site owner to operate authentication and backend infrastructure.\n\nDecap Turbo is an optional paid service layered over Decap CMS. Official pricing checked 2027-01-01:
 
 | Plan | Price | Sites / seats | Main limits/features |
 |---|---:|---|---|
