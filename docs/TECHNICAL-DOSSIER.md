@@ -28,6 +28,19 @@ For a small content-led site, content management is straightforward once the fil
 | Demo URL | `https://astrowind-lab.tirology.workers.dev` |
 | CMS / database | None |
 
+### Framework and integration details
+
+- Astro Content Layer API with a glob loader; articles are read at build time.
+- MDX for component-embedded posts.
+- Tailwind CSS v4 through the Vite plugin; CSS-first theme tokens and light/dark CSS variables.
+- Astro sitemap integration, icon integration, compression integration and the template's custom config integration.
+- Astro Fonts API for self-hosted/subset font delivery.
+- Local images use Astro Assets/Sharp; remote images can use Unpic/CDN providers.
+- Partytown is present as an opt-in but external-script offloading is disabled by default.
+- Google Analytics is an optional config integration; no upstream verification IDs or analytics account should be copied into a production site.
+
+**Security limitation:** the upstream v1 agent instructions explicitly say Astro's native CSP is not enabled because it conflicts with the default ClientRouter/view-transition setup and arbitrary third-party scripts. CSP is deferred to v2. This means v1 does not provide the same strict CSP posture as current Velocity; add security headers and a carefully tested CSP only as a separate task, not by blindly enabling the Astro CSP flag.
+
 The repository license is MIT. Keep the copyright and license notice when distributing. MIT permits commercial use, modification, distribution and sublicensing subject to its notice/permission conditions; it is supplied without warranty. This applies to licensed repository code, not automatically to third-party assets, fonts, images or external services.\n\n### Official template price\n\n- AstroWind v1: **$0**; the upstream maintainer distributes it as a free MIT open-source template. No official paid AstroWind v1 theme, CMS subscription or premium template bundle from the maintainer was found in the checked upstream repository/product references.\n- AstroWind v2: price and license terms were not verified in public source material at the research date. Do not assume it will have the same license as v1 until the actual v2 repository and LICENSE are published.
 
 ## Upstream status and roadmap
