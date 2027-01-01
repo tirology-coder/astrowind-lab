@@ -1,6 +1,6 @@
 # Set Up Decap CMS (Netlify)
 
-The template ships a Decap CMS admin at `/decapcms/` (`public/decapcms/index.html` + `config.yml`). It needs a Git-based backend; the shipped config uses Netlify's `git-gateway`.
+The upstream template can use Decap CMS, but this Cloudflare demo does not publish an admin at `/decapcms/`. The upstream starter config uses Netlify's `git-gateway`, which requires Netlify Identity and Git Gateway and is not configured for this Cloudflare Worker. Do not restore the admin files until a supported backend and authentication flow have been configured.
 
 ## Steps
 
